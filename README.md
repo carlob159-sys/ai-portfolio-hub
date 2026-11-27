@@ -11,6 +11,7 @@ Remote-oriented AI Engineering portfolio. Public showcases for hiring; commercia
 | [waszp-sail-number-cv](https://github.com/carlob159-sys/waszp-sail-number-cv) | Synthetic CV dataset factory + YOLO fine-tune path |
 | [rusc-gestionale-architecture](https://github.com/carlob159-sys/rusc-gestionale-architecture) | Product architecture (Next.js/Prisma/n8n) — code private |
 | [Sailing-Analizer](https://github.com/carlob159-sys/Sailing-Analizer) | Sailing performance analysis tooling |
+| [sailsense-live-showcase](https://github.com/carlob159-sys/sailsense-live-showcase) | Phone sailing instrument (product docs; app source private/paid) |
 
 ## Capabilities
 
@@ -24,6 +25,12 @@ Remote-oriented AI Engineering portfolio. Public showcases for hiring; commercia
 Italian & English one-pagers available on request / Downloads package.  
 Contact: carlob159@gmail.com · LinkedIn: [carlo-barberis-394475111](https://linkedin.com/in/carlo-barberis-394475111)
 
-## Note on paid / private work
+## Public vs paid — how to read this profile
 
-Production club systems, pharmacy automation IP, BackstageCare product code, and full datasets remain private. Public repos are sanitized showcases for evaluation by hiring managers.
+| On GitHub | Meaning |
+|-----------|---------|
+| **Public** repos | Free to view/clone (showcase MIT docs/code). For hiring, not a paid download wall. |
+| **Private** repos | Full commercial IP (RUSC app, BackstageCare, SailSense source, etc.). Not downloadable publicly. |
+| **Paid product** | SailSense Live (and similar) are sold as apps/services; GitHub showcase ≠ free full app. |
+
+Production club systems, pharmacy automation IP, BackstageCare product code, SailSense mobile source/keystores, and full datasets remain private. Public repos are sanitized showcases for hiring managers.
